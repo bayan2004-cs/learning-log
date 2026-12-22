@@ -22,4 +22,4 @@ using SQLAlchemy.
 - Write SQL queries without having to look things up.
 - Use Git day to day, including branches.
 - Feel at home in the terminal.
-- Understand HTTP well enough to build a simple API.
+- Build and deploy a complete API with tests.
