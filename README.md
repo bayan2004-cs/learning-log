@@ -23,3 +23,57 @@ using SQLAlchemy.
 - Use Git day to day, including branches.
 - Feel at home in the terminal.
 - Build and deploy a complete API with tests.
+  
+## Contact form API
+
+A small backend that receives a contact form, checks the data, and saves it to a PostgreSQL database.
+
+**Built with:** Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, Docker
+
+### How to run it (Windows PowerShell)
+
+Docker must be running before you start the app.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+docker run --name pg -e POSTGRES_PASSWORD=dev -p 5432:5432 -d postgres:16
+uvicorn main:app --reload
+```
+
+If the `pg` container already exists, use `docker start pg` instead of `docker run`.
+
+Then open http://127.0.0.1:8000/docs to try it.
+
+### Endpoints
+
+| Method | Path | What it does |
+|---|---|---|
+| GET | `/hello` | Returns a greeting |
+| POST | `/contact` | Checks the form and saves it to the database |
+
+Example body for `/contact`:
+
+```json
+{
+  "name": "Dana",
+  "email": "dana@example.com",
+  "message": "I would like a quote"
+}
+```
+
+Example response: `{"saved": true, "id": 1}`
+
+If a field is missing, the API returns a 422 error and saves nothing.
+
+### What I learned
+
+- How Pydantic checks incoming data
+- How to save data to PostgreSQL with SQLAlchemy
+- The app can't start if the database isn't running
+
+### Next steps
+
+- Check that the email address is valid
+- Move the database settings to a `.env` file
