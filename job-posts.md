@@ -1,6 +1,6 @@
 # Job posts
 
-Real job posts that mention CRM, Shopify, WooCommerce or report automation. Collected on 23 Dec 2026.
+Real job posts that mention CRM, Shopify, WooCommerce or report automation. Collected on 23 Dec 2026. Posts 11-20 were added on 30 Dec 2026.
 
 | # | Source | Job post | Mentions | What the client wants to automate |
 |---|---|---|---|---|
@@ -14,3 +14,13 @@ Real job posts that mention CRM, Shopify, WooCommerce or report automation. Coll
 | 8 | LinkedIn | [Senior Implementation Engineer, via Runtime](https://www.linkedin.com/jobs/view/4496348446/) | Shopify, WooCommerce | Connect online stores to marketplaces, shipping providers and ERPs, so orders and inventory are managed in one place |
 | 9 | Agency careers page | [HubSpot Automation Engineer, Process Pro Consulting](https://jobs.smartrecruiters.com/ProcessProConsulting/744000146826694-hubspot-automation-engineer-contract-to-hire-remote-hourly) | CRM | Route leads, update deals and lifecycle stages, clean CRM data and sync HubSpot with other tools for clients |
 | 10 | Agency careers page | [n8n Automation Expert, Clerro Technologies](https://www.clerrotech.com/careers/) | Reports | Automate reporting, lead enrichment, customer onboarding and content creation with n8n workflows |
+| 11 | Upwork | [WooCommerce Plugin Developer: EZ PIN API Integration](https://www.upwork.com/freelance-jobs/apply/WooCommerce-Plugin-Developer-Custom-PIN-API-Integration_~022135465158213855395/) | WooCommerce | Sell gift cards end to end: check stock, order the code from the supplier after payment, email it to the customer and update the order status |
+| 12 | Upwork | [Shopify Marketing Automation Specialist](https://www.upwork.com/freelance-jobs/apply/Shopify-Marketing-Automation-Specialist_~022137236343112460329/) | Shopify | Set up automated marketing and promotion workflows for a store that launched two months ago |
+| 13 | Upwork | [AI Automation expert needed (online store)](https://www.upwork.com/freelance-jobs/apply/Automation-expert-needed_~022137085596174776254/) | CRM | Match customer complaint emails to orders and draft replies, and enter supplier PDF invoices into the CRM |
+| 14 | Upwork | [AI Automation Specialist for a marketing agency (Make.com, Monday.com)](https://www.upwork.com/freelance-jobs/apply/Automation-Specialist-Make-com-ChatGPT-Monday-com-Slack-Gmail_~022135659119782406981/) | Reports | Produce daily and weekly executive reports, sort emails and Slack messages, and turn client requests into tasks |
+| 15 | Upwork | [n8n & GoHighLevel Developer for HVAC Lead Follow-Up](https://www.upwork.com/freelance-jobs/apply/n8n-GoHighLevel-Workflow-Automation-Developer-for-HVAC-Lead-Follow_~022137048874054061340/) | CRM | Create a CRM record for each new inquiry, text the customer after a missed callback and offer an appointment slot |
+| 16 | LinkedIn | [Ecommerce/CRM Specialist, FRĒDA SALVADOR](https://www.linkedin.com/jobs/view/4502967741/) | Shopify, CRM, reports | Run automated email and SMS flows for a Shopify store, and keep dashboards and weekly KPI recaps up to date |
+| 17 | LinkedIn | [Part-time Shopify Consultant, via R2 Global](https://www.linkedin.com/jobs/view/4504070149/) | Shopify | Connect client Shopify stores to ERP, payment, shipping and search tools (mostly setup and testing, not coding) |
+| 18 | Agency careers page | [CRM & Automation Specialist, Stevens Digital](https://www.stevens-digital.com/careers/crm-automation-specialist) | CRM | Route leads, send follow-ups and notifications, and fix broken automations for a roofing marketing agency |
+| 19 | Agency careers page | [HubSpot Solutions Developer, 1406 Consulting](https://1406consulting.applytojob.com/apply/mgdIiVmtXR/HubSpot-Solutions-Developer) | CRM | Sync HubSpot with other platforms and add custom Node or Python steps to client workflows |
+| 20 | Agency careers page | [Integration Engineer, Bluleadz](https://www.bluleadz.com/careers/crm-integration-engineer) | CRM, reports | Sync client software with HubSpot, clean the data, and build workflows and operating reports |
