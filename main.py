@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 from database import Base, Contact, engine
+from pydantic import EmailStr
 
 app = FastAPI()
 Base.metadata.create_all(engine)
@@ -12,7 +13,7 @@ def hello():
 
 class ContactForm(BaseModel):
     name: str
-    email: str
+    email: EmailStr
     message: str
 
 @app.post("/contact")
@@ -22,3 +23,10 @@ def contact(form: ContactForm):
         session.add(row)
         session.commit()
         return {"saved": True, "id": row.id}
+
+@app.get("/contact")
+def get_contacts():
+    with Session(engine) as session:
+        rows = session.query(Contact).all()
+        return rows
+
